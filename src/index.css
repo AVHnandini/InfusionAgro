@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+/* Responsive Background Styles */
+.app-background {
+  background: linear-gradient(135deg, #f0fdf4 0%, #ecfdf5 25%, #dbeafe 50%, #eff6ff 75%, #f0f9ff 100%);
+  min-height: 100vh;
+  position: relative;
+}
+
+.dark .app-background {
+  background: linear-gradient(135deg, #111827 0%, #1f2937 25%, #064e3b 50%, #1e3a8a 75%, #0f172a 100%);
+}
+
+/* Media Queries for Responsive Design */
+@media (max-width: 640px) {
+  .app-background {
+    background: linear-gradient(180deg, #f0fdf4 0%, #ecfdf5 50%, #dbeafe 100%);
+  }
+  
+  .dark .app-background {
+    background: linear-gradient(180deg, #111827 0%, #1f2937 50%, #064e3b 100%);
+  }
+}
+
+@media (min-width: 641px) and (max-width: 1024px) {
+  .app-background {
+    background: linear-gradient(135deg, #f0fdf4 0%, #ecfdf5 33%, #dbeafe 66%, #eff6ff 100%);
+  }
+  
+  .dark .app-background {
+    background: linear-gradient(135deg, #111827 0%, #1f2937 33%, #064e3b 66%, #1e3a8a 100%);
+  }
+}
+
+@media (min-width: 1025px) {
+  .app-background {
+    background: linear-gradient(135deg, #f0fdf4 0%, #ecfdf5 20%, #dbeafe 40%, #eff6ff 60%, #f0f9ff 80%, #fefce8 100%);
+  }
+  
+  .dark .app-background {
+    background: linear-gradient(135deg, #111827 0%, #1f2937 20%, #064e3b 40%, #1e3a8a 60%, #0f172a 80%, #1c1917 100%);
+  }
+}
+
+/* Ensure proper viewport handling */
+@media (min-width: 1440px) {
+  .app-background {
+    background-attachment: fixed;
+  }
+}
+
+/* High DPI displays */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+  .app-background {
+    background-size: 100% 100%;
+  }
+}
